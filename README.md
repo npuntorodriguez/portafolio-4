@@ -1,6 +1,6 @@
 # Portafolio de Fundamentos de Python: MÓDULO 4
 
-Este repositorio demuestra el dominio de los Fundamentos de Python, incluyendo **Manejo de Excepciones** y **Programación Orientada a Objetos (POO)**. Los scripts resuelven requerimientos funcionales de una institución educativa.
+Este repositorio demuestra el dominio de los Fundamentos de Python, incluyendo **Manejo de Excepciones** y **Programación Orientada a Objetos (POO)**. Los scripts resuelven requerimientos funcionales de una institución educativa inspirada en EDUNIDO.
 
 ##  Requerimientos Implementados
 
