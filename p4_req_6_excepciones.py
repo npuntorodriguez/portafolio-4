@@ -8,7 +8,7 @@ def calcular_cuota_segura():
     utilizando try/except para manejar errores de entrada (ValueError) y 
     errores matemáticos (ZeroDivisionError).
     """
-    print("\n--- 🛡️ CÁLCULO DE CUOTA SEGURO PARA MATRÍCULA ---")
+    print("\n---  CÁLCULO DE CUOTA SEGURO PARA MATRÍCULA ---")
     
     # Valores de ejemplo para la simulación
     monto_total = 50000 
