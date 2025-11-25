@@ -4,7 +4,7 @@
 
 # 1. Simulación de Progreso Semanal (Bucle FOR)
 total_semanas = 6
-print("--- 🗓️ SEGUIMIENTO ABSOLUTO DE MÓDULOS SEMANALES ---")
+print("---  SEGUIMIENTO ABSOLUTO DE MÓDULOS SEMANALES ---")
 
 # Bucle FOR: Se usa cuando se conoce el número de iteraciones (6 semanas)
 for semana in range(1, total_semanas + 1):

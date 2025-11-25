@@ -8,7 +8,7 @@ nota_final = 6.8
 certificado_nivel = ""
 mensaje_distincion = ""
 
-print("--- 🏆 CLASIFICADOR ABSOLUTO DE CERTIFICADOS ---")
+print("--- CLASIFICADOR ABSOLUTO DE CERTIFICADOS ---")
 print(f"Nota Final del Estudiante: {nota_final:.2f}")
 
 # 2. Sentencia Condicional ABSOLUTA para la Clasificación
